@@ -2,7 +2,7 @@
 
 These notebooks need an H100 GPU. They are the versions used for the recorded Week 6 demos. Students on the free Colab tier should use the T4 notebooks in `demos/week6/`.
 
-Each notebook here covers the same idea as its T4 counterpart, at the scale shown in the lecture: real model sizes, H100 bandwidth and the numbers on the slides. If you have an H100, run these to reproduce the lecture results. If you do not, the T4 notebooks teach the same method.
+Each notebook here covers the same idea as its T4 counterpart, at the scale shown in the lecture: real model sizes, H100 bandwidth and the numbers shown in the lecture. If you have an H100, run these to reproduce the lecture results. If you do not, the T4 notebooks teach the same method.
 
 ## How to run a notebook
 1. Click the **Open in Colab** badge at the top of the notebook, or in the table below.
@@ -15,13 +15,13 @@ On a dedicated H100 all five notebooks together take under 5 minutes. Colab is s
 
 ## The notebooks
 
-| Notebook | Module | Slides | Time | T4 version |
+| Notebook | Module | Lecture topics | Time | T4 version |
 |---|---|---|---|---|
-| [Bound_One_Decode_Step_H100.ipynb](Bound_One_Decode_Step_H100.ipynb) | Module 1: Roofline analysis | 10 to 12 | about 2 min | [Decode_Step_Bound_Demo_Colab.ipynb](../Decode_Step_Bound_Demo_Colab.ipynb) |
-| [One_Kernel_Two_Memory_Levels_H100.ipynb](One_Kernel_Two_Memory_Levels_H100.ipynb) | Module 2: Bytes per memory level | 18 and 19 | about 2 min | [Memory_Levels_Demo_Colab.ipynb](../Memory_Levels_Demo_Colab.ipynb) |
-| [Decode_Loop_Profile_Demo_H100.ipynb](Decode_Loop_Profile_Demo_H100.ipynb) | Module 3: The overhead term | 34 and 36 to 42 | about 15 min | [Decode_Loop_Profile_Demo_Colab.ipynb](../Decode_Loop_Profile_Demo_Colab.ipynb) |
-| [Four_Ways_To_Benchmark_Wrong_H100.ipynb](Four_Ways_To_Benchmark_Wrong_H100.ipynb) | Module 4: Benchmarking and the cost model | 48 and 49 | about 1 min | [Benchmarking_Rules_Demo_Colab.ipynb](../Benchmarking_Rules_Demo_Colab.ipynb) |
-| [Buckets_And_Warmup_H100.ipynb](Buckets_And_Warmup_H100.ipynb) | Module 5: The serving runtime | 65 and 66 | about 3 min | [Buckets_And_Warmup_Demo_Colab.ipynb](../Buckets_And_Warmup_Demo_Colab.ipynb) |
+| [Bound_One_Decode_Step_H100.ipynb](Bound_One_Decode_Step_H100.ipynb) | Module 1: Roofline analysis | the roofline, bounding one decode step | about 2 min | [Decode_Step_Bound_Demo_Colab.ipynb](../Decode_Step_Bound_Demo_Colab.ipynb) |
+| [One_Kernel_Two_Memory_Levels_H100.ipynb](One_Kernel_Two_Memory_Levels_H100.ipynb) | Module 2: Bytes per memory level | one arithmetic intensity per level | about 2 min | [Memory_Levels_Demo_Colab.ipynb](../Memory_Levels_Demo_Colab.ipynb) |
+| [Decode_Loop_Profile_Demo_H100.ipynb](Decode_Loop_Profile_Demo_H100.ipynb) | Module 3: The overhead term | overhead patterns in a trace, the slow decode loop | about 15 min | [Decode_Loop_Profile_Demo_Colab.ipynb](../Decode_Loop_Profile_Demo_Colab.ipynb) |
+| [Four_Ways_To_Benchmark_Wrong_H100.ipynb](Four_Ways_To_Benchmark_Wrong_H100.ipynb) | Module 4: Benchmarking and the cost model | benchmarking compiled code | about 1 min | [Benchmarking_Rules_Demo_Colab.ipynb](../Benchmarking_Rules_Demo_Colab.ipynb) |
+| [Buckets_And_Warmup_H100.ipynb](Buckets_And_Warmup_H100.ipynb) | Module 5: The serving runtime | bucketing, warmup and compile guards | about 3 min | [Buckets_And_Warmup_Demo_Colab.ipynb](../Buckets_And_Warmup_Demo_Colab.ipynb) |
 
 ## What to expect
 The values below come from an H100 run with the PyTorch release current when the course was recorded. They show what a correct run looks like. Other GPUs and releases give different numbers, but the same pattern.

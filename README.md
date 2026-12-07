@@ -39,7 +39,7 @@ Do not edit the `Checkpoint` cells or the results cell. They define how the lab 
 
 ## Demos
 
-Short notebooks that go with the lecture videos. They have no TODOs or checkpoints. Run them to see a tool on a real run. Each notebook says which lecture slides it follows, runs on a free Colab T4 unless it says otherwise, and takes one to three minutes.
+Short notebooks that go with the lecture videos. They have no TODOs or checkpoints. Run them to see a tool on a real run. Each notebook says which week, module and lecture topics it follows, runs on a free Colab T4 unless it says otherwise, and takes one to three minutes.
 
 | Week | Module | Demo | Open |
 |------|--------|------|------|
