@@ -64,6 +64,7 @@ Short notebooks that go with the lecture videos. They have no TODOs or checkpoin
 | 6 | Module 3: The overhead term | Profile a decode loop, from slow to fixed | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dataflow-arch-for-ai/dataflow-arch-for-ai/blob/main/demos/week6/Decode_Loop_Profile_Demo_Colab.ipynb) |
 | 6 | Module 4: Benchmarking and the cost model | Four ways to benchmark wrong | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dataflow-arch-for-ai/dataflow-arch-for-ai/blob/main/demos/week6/Benchmarking_Rules_Demo_Colab.ipynb) |
 | 6 | Module 5: The serving runtime | Buckets and warmup | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dataflow-arch-for-ai/dataflow-arch-for-ai/blob/main/demos/week6/Buckets_And_Warmup_Demo_Colab.ipynb) |
+| 6 | Module 3: The overhead term (H100) | Profile a decode loop on a 1.7B model, with CUDA Graphs | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dataflow-arch-for-ai/dataflow-arch-for-ai/blob/main/demos/week6/h100/Decode_Loop_Profile_Demo_H100.ipynb) |
 
 ## Repository structure
 
@@ -85,6 +86,7 @@ dataflow-arch-for-ai/
 │   ├── week4/                   # 3 demos
 │   ├── week5/                   # 4 demos, including Provenance_Demo_Colab.ipynb
 │   └── week6/                   # 5 demos
+│       └── h100/                # 5 H100 demos used in the recording
 └── resources/
     └── landscape-map.md         # the running reference table, extended each week
 ```
